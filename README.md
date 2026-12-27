@@ -2,11 +2,19 @@
 
 **Painel independente para quem joga pelo aplicativo oficial do Sal & Pólvora instalado no Windows. Uma conta, um capitão.** A edição para Windows não acompanha o jogo pelo navegador.
 
-[**Baixar o instalador para Windows x64**](https://github.com/FelizardLuan/ajudante-de-bordo-app/releases/latest/download/Ajudante-de-Bordo-App-1.0.0-x64.msi) · [Manual completo](https://github.com/FelizardLuan/ajudante-de-bordo-app/releases/latest/download/Manual.html) · [Versões](https://github.com/FelizardLuan/ajudante-de-bordo-app/releases)
+[**Baixar o instalador para Windows x64**](https://github.com/FarolDeCobre/ajudante-de-bordo-app/releases/download/v1.1.0/Ajudante-de-Bordo-App-1.1.0-x64.msi) · [Manual completo](https://github.com/FarolDeCobre/ajudante-de-bordo-app/releases/download/v1.1.0/Manual.html) · [Versões](https://github.com/FarolDeCobre/ajudante-de-bordo-app/releases)
+
+## Novo na versão 1.1.0 · Guia de drops
+
+- **Navios** reúne os 10 lendários. Encontre a zona pelo número P e pelo nome, com as chances de planta na pesca e de peça na caça em porcentagem e em “1 em X”. São taxas-base. A frequência do sorteio na pesca permanece desconhecida.
+- **Comparar** permite ordenar por DPS, casco, alcance, capacidade e outros atributos. Selecione um navio para ver a habilidade e o custo da forja. O DPS considera apenas a bordada e a cadência de base.
+- **Pólvora, Brumas e Corais** reúnem as 144 relíquias das 24 ilhas. Clique em uma ilha para consultar os nomes, as raridades e os bônus. As estimativas de nível 1 usam os fatores ×1, ×2,35 e ×2,65. A coluna **Seu Caderno** mostra os valores lidos no jogo.
+
+Para atualizar da versão anterior, feche o Ajudante no X e execute o novo instalador. O histórico local é preservado.
 
 ## Como começar
 
-1. Use Windows 10 ou 11 de 64 bits e .NET Framework 4.8. Baixe o arquivo **Ajudante-de-Bordo-App-1.0.0-x64.msi** na página da versão. O instalador não possui assinatura digital. Confira a origem e o SHA-256 antes de executar.
+1. Use Windows 10 ou 11 de 64 bits e .NET Framework 4.8. Baixe o arquivo **Ajudante-de-Bordo-App-1.1.0-x64.msi** na página da versão. O instalador não possui assinatura digital. Confira a origem e o SHA-256 antes de executar.
 2. Clique em **Instalar**. Abra **Ajudante de bordo - App Windows** pelo menu Iniciar ou pela Área de Trabalho.
 3. Abra o aplicativo oficial do jogo em português, entre na sua conta e deixe a barra do capitão visível. O ajudante procura a instalação padrão em `%LOCALAPPDATA%\Programs\SalEPolvora\SalEPolvora.exe`.
 4. Aguarde o nome aparecer na aba **Agora**. O painel fica vinculado ao primeiro capitão detectado. A leitura pausa ao detectar outro nome ou mais de uma janela do jogo.
@@ -21,6 +29,7 @@ O painel se baseia nas informações que o aplicativo mostra ao Windows. Ele nã
 | Papagaio e Avisos | Últimos 100 anúncios observados e avisos das últimas 3 viagens |
 | Caderno, Bônus e Relíquias | Coleções, itens faltantes, efeitos e acompanhamento de mapas |
 | Viagens | Histórico de três dias pela data da partida, detalhes de cada viagem e exportação CSV |
+| Guia de drops | Zonas, chances de plantas e peças, atributos dos navios e relíquias por ilha |
 | Estoque | Armazém, cofre, correio e baú por categoria |
 | Filas e Obras | Produção, prazos, histórico de ofícios e construções, calculadora de custos |
 | Telegram e Ajustes | Notificações opcionais, resumos de viagem e alertas locais |
@@ -49,12 +58,12 @@ Você pode receber avisos de eventos, Papagaio, produção, obras, encontros e n
 - O Telegram começa desativado. O vínculo consulta mensagens recentes do seu bot para encontrar o código. Se ativado, o painel envia ao Telegram os alertas escolhidos e dados da viagem. Use **Desvincular** para remover o vínculo ativo e os avisos pendentes.
 - Para atualizar, feche o Ajudante e execute o novo instalador. Remova em **Configurações → Aplicativos → Aplicativos instalados**. O histórico local é preservado.
 
-## Versão 1.0.0
+## Versão 1.1.0
 
 SHA-256 do instalador
 
 ```text
-AA2A6032045860127695718418372350D0E6675A8666AF2BBEC0AA2A412425F3
+26A47B2D7A50DCF8A161F033D0762612289333547FF883235C4F4A96C22346EF
 ```
 
 Distribuição do aplicativo e do manual. Os arquivos automáticos de código-fonte do GitHub contêm o material deste repositório. Para instalar, escolha o arquivo **.msi**.
