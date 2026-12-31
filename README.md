@@ -2,9 +2,19 @@
 
 **Painel independente para quem joga pelo aplicativo oficial do Sal & Pólvora instalado no Windows. Uma conta, um capitão.** A edição para Windows não acompanha o jogo pelo navegador.
 
-[**Baixar o instalador para Windows x64**](https://github.com/FarolDeCobre/ajudante-de-bordo-app/releases/download/v1.2.0/Ajudante-de-Bordo-App-1.2.0-x64.msi) · [Manual completo](https://github.com/FarolDeCobre/ajudante-de-bordo-app/releases/download/v1.2.0/Manual.html) · [Versões](https://github.com/FarolDeCobre/ajudante-de-bordo-app/releases)
+[**Baixar o instalador para Windows x64**](https://github.com/FarolDeCobre/ajudante-de-bordo-app/releases/download/v1.3.0/Ajudante-de-Bordo-App-1.3.0-x64.msi) · [Manual completo](https://github.com/FarolDeCobre/ajudante-de-bordo-app/releases/download/v1.3.0/Manual.html) · [Versões](https://github.com/FarolDeCobre/ajudante-de-bordo-app/releases)
 
-## Novo na versão 1.2.0 · Calculadora de raridade
+## Novidades da versão 1.3.0
+
+- **Farm** compara recursos, XP e ouro por hora e por 100 ondas ou lances. O histórico de farm fica salvo no computador mesmo depois dos três dias do diário de viagens.
+- **Lendários** acompanha as tentativas dos dez navios. Escolha o modelo para estimar quantas tentativas e horas faltam para atingir cada probabilidade acumulada.
+- **Chances** reúne as frequências observadas por zona, setor, atividade e bônus. Confira o tamanho da amostra ao comparar áreas.
+- **Talentos** permite planejar rotas entre 164 nós, buscar efeitos e habilidades e ver o nível necessário com seus pontos extras.
+- **Ajustes** permite escolher cada tipo de aviso separadamente para Windows e Telegram. Há alertas de planta ou peça lendária e de recursos em alta. A fila de profissões avisa quando o último pedido termina.
+
+Para registrar um recurso em alta, abra **Carta Náutica → Onde sai? → Em alta no mar** no jogo. O radar guarda o horário da leitura. O painel não consulta o servidor do jogo nem prevê o horário da próxima mudança.
+
+## Calculadora de raridade
 
 - Na aba **Raridade**, escolha um dos 65 navios e informe o nível do barco, de 1 a 1.000. Os modelos ficam agrupados por origem e tipo. Os 10 lendários aparecem em ordem de perigo, de P6 a P24.
 - Compare duas pontuações no mesmo nível e veja a diferença de bordada, DPS e casco. As estimativas são de **valores de base**. Melhorias do Estaleiro, refino, talentos, relíquias e outros bônus ficam fora do cálculo.
@@ -13,7 +23,7 @@
 
 ## Guia de drops
 
-- **Navios** reúne os 10 lendários. Encontre a zona pelo número P e pelo nome, com as chances de planta na pesca e de peça na caça em porcentagem e em “1 em X”. São taxas-base. A frequência do sorteio na pesca permanece desconhecida.
+- **Navios** reúne os 10 lendários. Encontre a zona pelo número P e pelo nome, com as chances de planta na pesca e de peça na caça em porcentagem e em “1 em X”. São taxas-base. A projeção usa uma tentativa de planta a cada oito lances normais e uma de peça por vitória confirmada sobre pirata na zona do navio. Essa simulação pressupõe sorteios independentes e não garante um drop.
 - **Comparar** permite ordenar por DPS, casco, alcance, capacidade e outros atributos. Selecione um navio para ver a habilidade e o custo da forja. O DPS considera apenas a bordada e a cadência de base.
 - **Pólvora, Brumas e Corais** reúnem as 144 relíquias das 24 ilhas. Clique em uma ilha para consultar os nomes, as raridades e os bônus. As estimativas de nível 1 usam os fatores ×1, ×2,35 e ×2,65. A coluna **Seu Caderno** mostra os valores lidos no jogo.
 
@@ -21,7 +31,7 @@ Para atualizar da versão anterior, feche o Ajudante no X e execute o novo insta
 
 ## Como começar
 
-1. Use Windows 10 ou 11 de 64 bits e .NET Framework 4.8. Baixe o arquivo **Ajudante-de-Bordo-App-1.2.0-x64.msi** na página da versão. O instalador não possui assinatura digital. Confira a origem e o SHA-256 antes de executar.
+1. Use Windows 10 ou 11 de 64 bits e .NET Framework 4.8. Baixe o arquivo **Ajudante-de-Bordo-App-1.3.0-x64.msi** na página da versão. O instalador não possui assinatura digital. Confira a origem e o SHA-256 antes de executar.
 2. Clique em **Instalar**. Abra **Ajudante de bordo - App Windows** pelo menu Iniciar ou pela Área de Trabalho.
 3. Abra o aplicativo oficial do jogo em português, entre na sua conta e deixe a barra do capitão visível. O ajudante procura a instalação padrão em `%LOCALAPPDATA%\Programs\SalEPolvora\SalEPolvora.exe`.
 4. Aguarde o nome aparecer na aba **Agora**. O painel fica vinculado ao primeiro capitão detectado. A leitura pausa ao detectar outro nome ou mais de uma janela do jogo.
@@ -38,6 +48,9 @@ O painel se baseia nas informações que o aplicativo mostra ao Windows. Ele nã
 | Viagens | Histórico de três dias pela data da partida, detalhes de cada viagem e exportação CSV |
 | Guia de drops | Zonas, chances de plantas e peças, atributos dos navios e relíquias por ilha |
 | Raridade | Comparação de bordada, DPS e casco por nível e raridade, com chances da Carta do Astrólogo |
+| Talentos | Simulador de rotas, custos, habilidades e nível do capitão |
+| Farm e Chances | Comparação por local e atividade, radar de recursos e frequência observada de eventos |
+| Lendários | Tentativas, metas de probabilidade e estimativas de tempo |
 | Estoque | Armazém, cofre, correio e baú por categoria |
 | Filas e Obras | Produção, prazos, histórico de ofícios e construções, calculadora de custos |
 | Telegram e Ajustes | Notificações opcionais, resumos de viagem e alertas locais |
@@ -52,7 +65,7 @@ O resumo final pode ser lido com o chat em outra aba. Se a tela de retorno não 
 2. No painel, abra **Telegram → Copiar código**.
 3. Abra a conversa privada com **o bot que você criou**, toque em **Iniciar** e envie a ele apenas o código que começa com `bordo-`.
 4. Volte ao BotFather, copie o token de acesso e cole no campo protegido do Ajudante. Clique em **Vincular chat** e aguarde a confirmação.
-5. Marque **Ativar Telegram**, selecione os avisos, clique em **Salvar** e depois em **Enviar teste**. Confira a mensagem no celular.
+5. Marque **Ativar Telegram**, clique em **Salvar** e depois em **Enviar teste**. Confira a mensagem no celular. Escolha os alertas em **Ajustes → Quais avisos receber**, na coluna **Telegram**.
 
 **Guarde o token em segredo.** Não o envie ao bot, a outros jogadores, ao suporte nem em capturas de tela. Se ele vazar, revogue-o no BotFather e refaça o vínculo. Se o código não for encontrado, confira a conversa, envie o código atual novamente e cole o token de novo.
 
@@ -66,12 +79,12 @@ Você pode receber avisos de eventos, Papagaio, produção, obras, encontros e n
 - O Telegram começa desativado. O vínculo consulta mensagens recentes do seu bot para encontrar o código. Se ativado, o painel envia ao Telegram os alertas escolhidos e dados da viagem. Use **Desvincular** para remover o vínculo ativo e os avisos pendentes.
 - Para atualizar, feche o Ajudante e execute o novo instalador. Remova em **Configurações → Aplicativos → Aplicativos instalados**. O histórico local é preservado.
 
-## Versão 1.2.0
+## Versão 1.3.0
 
 SHA-256 do instalador
 
 ```text
-6917E524AED15E3D572871A89C307C320C0AF0FD5972532610D4821D4F294B73
+E842C57C48085ED32A3CF8B3D8FE343BA88622F6672E9719B3BD61C646AE6BCB
 ```
 
 Distribuição do aplicativo e do manual. Os arquivos automáticos de código-fonte do GitHub contêm o material deste repositório. Para instalar, escolha o arquivo **.msi**.
